@@ -1,0 +1,361 @@
+/*
+  ITD110 Zen Garden Project
+  Your name: Myles Dupreee
+  Your design concept (one sentence): A colorful page for 8th graders on a tour that persuades them to go to Arlington Tech.
+
+  All of your CSS goes in this file.
+*/
+
+{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #eef3f7;
+    color: #172b3a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #123047;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+#skip-to-content,
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background-color: #ffffff;
+    color: #123047;
+    padding: 12px;
+    z-index: 100;
+}
+
+#skip-to-content:focus,
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+}
+#disclaimer {
+    background-color: #ffdf80;
+    color: #302300;
+    padding: 15px 5%;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 4px solid #a56b00;
+    font-size: 1rem;
+}
+
+#disclaimer a {
+    color: #003d70;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+header {
+    background-color: #123047;
+    color: white;
+    padding: 30px 5%;
+}
+
+header h1,
+header h2,
+header h3 {
+    color: white;
+}
+
+header p {
+    color: #ffffff;
+}
+#main-nav {
+    background-color: #087e83;
+}
+
+#main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav .menu-item {
+    position: relative;
+}
+
+#main-nav a {
+    display: block;
+    color: #ffffff;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#main-nav a:hover {
+    background-color: #075b60;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 200px;
+    background-color: #123047;
+    padding: 0;
+    z-index: 10;
+}
+
+/* The submenu opens when hovered over or focused. */
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+.submenu a {
+    padding: 12px;
+}
+a:focus,
+button:focus {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+a {
+    color: #00656b;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "hero hero"
+        "news events"
+        "quick-links quick-links";
+    gap: 25px;
+}
+#hero {
+    grid-area: hero;
+    min-height: 25vw;
+    background-color: #d5eeee;
+    background-image: linear-gradient(
+        120deg,
+        #d5eeee,
+        #ffffff
+    );
+    padding: 45px 5%;
+    border-left: 7px solid #087e83;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#hero h1,
+#hero h2 {
+    color: #123047;
+}
+
+#hero p {
+    font-size: 1.15rem;
+}
+#news {
+    grid-area: news;
+}
+
+#news .card {
+    background-color: #ffffff;
+    border: 1px solid #d2dce4;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+#news .card h3 {
+    color: #087e83;
+}
+
+#news .card p {
+    color: #172b3a;
+}
+
+/* =========================
+   EVENTS SECTION
+========================= */
+
+#events {
+    grid-area: events;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 5px solid #087e83;
+}
+
+.event {
+    padding: 15px 0;
+    border-bottom: 1px solid #ccd7df;
+}
+
+.event:last-child {
+    border-bottom: none;
+}
+
+/* =========================
+   QUICK LINKS SECTION
+========================= */
+
+#quick-links {
+    grid-area: quick-links;
+    background-color: #123047;
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#quick-links h2,
+#quick-links h3 {
+    color: #ffffff;
+}
+
+#quick-links a {
+    color: #8fe5e2;
+    font-weight: bold;
+}
+
+#quick-links a:hover {
+    color: #ffffff;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+}
+footer {
+    background-color: #123047;
+    color: #ffffff;
+    padding: 30px 5%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer h2,
+footer h3 {
+    color: #ffffff;
+}
+
+footer a {
+    color: #8fe5e2;
+}
+@media screen and (max-width: 700px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    main {
+        width: 94%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "hero"
+            "news"
+            "events"
+            "quick-links";
+        gap: 15px;
+    }
+
+    #hero {
+        padding: 25px 15px;
+        min-height: 50vh;
+    }
+
+    /* Stack the main navigation links on phones. */
+
+    #main-nav ul {
+        flex-direction: column;
+    }
+
+    #main-nav a {
+        padding: 12px 15px;
+    }
+
+    /* Phones do not have reliable hover controls,
+       so submenu links stay visible on small screens. */
+
+    .submenu {
+        display: block;
+        position: static;
+        background-color: #075b60;
+        min-width: 100%;
+    }
+
+    .submenu a {
+        padding-left: 30px;
+    }
+
+    #disclaimer {
+        padding: 15px;
+        font-size: 0.95rem;
+    }
+
+    #news .card,
+    #events,
+    #quick-links {
+        padding: 18px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+
