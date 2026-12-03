@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
-  Your name: Myles Dupreee
-  Your design concept (one sentence): A colorful page for 8th graders on a tour that persuades them to go to Arlington Tech.
+  Your name: Myles Dupree
+  Your design concept (one sentence): A colorful newspaper about Arlington Tech..
 
   All of your CSS goes in this file.
 */
@@ -22,11 +22,11 @@ body {
 h1, h2, h3 {
     font-family: Georgia, "Times New Roman", serif;
     color: #123047;
-    line-height: 1.2;
+    line-height: 1;
 }
 
 h1 {
-    font-size: 2.5rem;
+    font-size: 3rem;
 }
 
 h2 {
@@ -34,7 +34,7 @@ h2 {
 }
 
 h3 {
-    font-size: 1.3rem;
+    font-size: 1rem;
 }
 
 p {
@@ -42,13 +42,9 @@ p {
 }
 #skip-to-content,
 .skip-link {
-    position: absolute;
-    left: -9999px;
-    top: 0;
     background-color: #ffffff;
     color: #123047;
     padding: 12px;
-    z-index: 100;
 }
 
 #skip-to-content:focus,
@@ -100,15 +96,10 @@ header p {
     padding: 0;
 }
 
-#main-nav .menu-item {
-    position: relative;
-}
-
 #main-nav a {
     display: block;
     color: #ffffff;
     padding: 15px 20px;
-    text-decoration: none;
     font-weight: bold;
 }
 
@@ -118,13 +109,11 @@ header p {
 
 .submenu {
     display: none;
-    position: absolute;
     top: 100%;
     left: 0;
     min-width: 200px;
     background-color: #123047;
     padding: 0;
-    z-index: 10;
 }
 
 /* The submenu opens when hovered over or focused. */
@@ -197,7 +186,6 @@ main {
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 20px;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
 
 #news .card h3 {
@@ -207,10 +195,6 @@ main {
 #news .card p {
     color: #172b3a;
 }
-
-/* =========================
-   EVENTS SECTION
-========================= */
 
 #events {
     grid-area: events;
@@ -228,10 +212,6 @@ main {
 .event:last-child {
     border-bottom: none;
 }
-
-/* =========================
-   QUICK LINKS SECTION
-========================= */
 
 #quick-links {
     grid-area: quick-links;
@@ -255,16 +235,11 @@ main {
     color: #ffffff;
 }
 
-/* =========================
-   IMAGES
-========================= */
-
 img {
     max-width: 100%;
     height: auto;
     display: block;
     border-radius: 8px;
-    object-fit: cover;
 }
 footer {
     background-color: #123047;
@@ -322,9 +297,6 @@ footer a {
     #main-nav a {
         padding: 12px 15px;
     }
-
-    /* Phones do not have reliable hover controls,
-       so submenu links stay visible on small screens. */
 
     .submenu {
         display: block;
