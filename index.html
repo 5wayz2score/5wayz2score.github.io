@@ -1,25 +1,63 @@
-<DOCTYPE html>
-
-<html lang= "en">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-       <link rel= "icon" href="favicon.png" type="image/png" sizes="16x16 32x32"
-       <title>Myles</title>
-      <script src="validate.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Homepage</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
 
-<style>
+    h1 {
+      margin-bottom: 0.5rem;
+    }
 
-body{
+    .secret-box {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 20px 28px;
+      margin-top: 24px;
+      max-width: 600px;
+    }
 
-background-color:PapayaWhip;
+    .secret-label {
+      font-size: 1rem;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 10px;
+    }
 
-}
-
-</style>
+    .binary-text {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 1rem;
+      color: #38bdf8;
+    }
+  </style>
 </head>
 <body>
-     <p>goodbye</p>
-  </body>
-</html>
-<blockquote>Be the change that you wish to see in the world</blockquote>
 
+  <h1>Welcome to My Homepage!</h1>
+  <p>Can you decode the secret message below?</p>
+
+  <div class="secret-box">
+    <div class="secret-label">Secret ASCII Binary Message</div>
+
+    <div class="binary-text">
+      01001000 01100101 01101100 01101100 01101111 00100000 01010111 01101111 01110010 01101100 01100100 00100001
+    </div>
+  </div>
+
+</body>
+</html>
